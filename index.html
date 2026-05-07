@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Программы Тренировок</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <header>
+        <nav>
+            <ul>
+                <li><a href="#about">О нас</a></li>
+                <li><a href="#programs">Программы</a></li>
+                <li><a href="#reviews">Обратная связь</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <section id="about" class="section">
+        <div class="container">
+            <h1>О нас</h1>
+            <p>Добро пожаловать на сайт по покупке программ тренировок! Мы предлагаем программы тренировок, разработанные под ваш уровень. Наши программы созданы профессионалами для достижения максимальных результатов.</p>
+        </div>
+    </section>
+
+    <section id="programs" class="section">
+        <div class="container">
+            <h1>Программы</h1>
+            <div class="program-cards">
+                
+                <div class="program-card">
+                    <img src="images/beginner.jpg" alt="Новичок" width="250" height="250" style="object-fit: cover; border-radius: 20px;">
+                    <h2>Новичок</h2>
+                    <p class="description"> Подходит для людей со стажем тренировок менее 1 года</p>
+                    <p class="price">Стоимость: 999 ₽</p>
+                    <button class="buy-button">Купить</button>
+                </div>
+                
+                <div class="program-card">
+                    <img src="images/advanced.jpg" alt="Продвинутый" width="250" height="250" style="object-fit: cover; border-radius: 20px;">
+                    <h2>Продвинутый</h2>
+                    <p class="description"> Подходит для людей со стажем тренировок от 1 до 3 лет</p>
+                    <p class="price">Стоимость: 1999 ₽</p>
+                    <button class="buy-button">Купить</button>
+                </div>
+                
+                <div class="program-card">
+                    <img src="images/pro.jpg" alt="Профи" width="250" height="250" style="object-fit: cover; border-radius: 20px;">
+                    <h2>Профи</h2>
+                    <p class="description"> Подходит для людей со стажем тренировок от 3 лет и выше</p>
+                    <p class="price">Стоимость: 2999 ₽</p>
+                    <button class="buy-button">Купить</button>
+                </div>
+                
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="section">
+        <div class="container">
+            <h1>Обратная связь</h1>
+            <form class="review-form">
+                <div class="form-group">
+                    <label for="name">Ваше имя</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+                <div class="form-group">
+                    <label for="gmail">Ваш Gmail <span class="required-star">*</span></label>
+                    <input type="email" id="gmail" name="gmail" placeholder="1234@gmail.com" required>
+                </div>
+                <div class="form-group">
+                    <label for="review">Ваш отзыв</label>
+                    <textarea id="review" name="review" rows="4" required></textarea>
+                </div>
+                <button type="submit" class="submit-button">Отправить</button>
+            </form>
+            
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>67</p>
+        </div>
+    </footer>
+
+</body>
+</html>
